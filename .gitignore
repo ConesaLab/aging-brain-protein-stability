@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+out*/
+logs/
+*.tsv
+*.tsv.gz
+*.npz
+*.joblib
+*.cif.gz
+*.json
